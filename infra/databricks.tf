@@ -144,11 +144,11 @@ resource "databricks_job" "pipeline" {
     branch   = "main"
   }
 
-  # Toda semana, sábado às 03:00. Pausado até o pipeline ser validado de novo.
+  # Toda semana, sábado às 03:00.
   schedule {
     quartz_cron_expression = "23 0 3 ? * Sat"
     timezone_id            = "America/Sao_Paulo"
-    pause_status           = "PAUSED"
+    pause_status           = "UNPAUSED"
   }
 
   queue {
