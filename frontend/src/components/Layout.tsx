@@ -28,7 +28,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
   }, [darkMode]);
 
   return (
-    <div className="flex h-dvh bg-gray-200/70 dark:bg-gray-900 transition-colors duration-200">
+    <div className="flex h-dvh">
       {/* Sidebar */}
       <div
         className={`fixed md:static inset-y-0 left-0 transform ${
